@@ -1,0 +1,310 @@
+{
+  "primaryPublicTarget": "https://www.bdmhistoricalrecords.dia.govt.nz/search/",
+  "purchaseSubmitted": false,
+  "playwright": "1.58.0",
+  "browser": "Chrome for Testing 145.0.7632.6 (headless Chromium)",
+  "node": "v24.22.3",
+  "latestLiveRun": {
+    "startedUTC": "2026-11-27T22:12:17.656Z",
+    "invocations": [
+      {
+        "scope": "checkout",
+        "startUTC": "2026-11-27T22:17:01.252Z",
+        "elapsedSeconds": 52.9,
+        "outcomes": {
+          "passed": 1
+        }
+      },
+      {
+        "scope": "remaining archive checks",
+        "startUTC": "2026-11-27T22:12:17.656Z",
+        "elapsedSeconds": 44.9,
+        "outcomes": {
+          "passed": 2,
+          "known defect reproduced": 2
+        }
+      }
+    ],
+    "outcomes": {
+      "passed": 3,
+      "known defect reproduced": 2
+    },
+    "tests": [
+      {
+        "case": "L1 a pending search shows progress and browser Back restores a usable starting point",
+        "project": "live-desktop",
+        "outcome": "passed",
+        "seconds": 11.1,
+        "loader-geometry": {
+          "width": 130,
+          "height": 16,
+          "left": 695,
+          "right": 825,
+          "viewport": 1440,
+          "contained": true
+        },
+        "finalActionAttempts": 0,
+        "unexpectedNavigationRequests": 0,
+        "archivePageErrors": 0,
+        "hostedExceptionCounts": {},
+        "merchantHandoffSent": false,
+        "gatewayBackgroundWritesBlocked": 0,
+        "gatewayWriteResponses": 0
+      },
+      {
+        "case": "L2 every registration and data cell survives pagination and two sort choices",
+        "project": "live-desktop",
+        "outcome": "passed",
+        "seconds": 16.8,
+        "catalog-size": {
+          "distinctRegistrations": 52,
+          "pages": 2,
+          "fieldsPerRow": 5
+        },
+        "finalActionAttempts": 0,
+        "unexpectedNavigationRequests": 0,
+        "archivePageErrors": 0,
+        "hostedExceptionCounts": {},
+        "merchantHandoffSent": false,
+        "gatewayBackgroundWritesBlocked": 0,
+        "gatewayWriteResponses": 0
+      },
+      {
+        "case": "NZ-02 every visible death-search text field should have an accessible name",
+        "project": "live-desktop",
+        "outcome": "known defect reproduced",
+        "seconds": 6.2,
+        "field-label-audit": {
+          "fieldNames": [
+            "dsur",
+            "dfirst",
+            "ddate_lower",
+            "ddate_upper",
+            "natno"
+          ]
+        },
+        "finalActionAttempts": 0,
+        "unexpectedNavigationRequests": 0,
+        "archivePageErrors": 0,
+        "hostedExceptionCounts": {},
+        "merchantHandoffSent": false,
+        "gatewayBackgroundWritesBlocked": 0,
+        "gatewayWriteResponses": 0
+      },
+      {
+        "case": "NZ-01 search and results should fit a 390 px viewport",
+        "project": "live-mobile",
+        "outcome": "known defect reproduced",
+        "seconds": 8.9,
+        "viewport-widths": {
+          "form": {
+            "viewport": 390,
+            "documentWidth": 984
+          },
+          "results": {
+            "viewport": 390,
+            "documentWidth": 984
+          },
+          "tableWidth": 900
+        },
+        "finalActionAttempts": 0,
+        "unexpectedNavigationRequests": 0,
+        "archivePageErrors": 0,
+        "hostedExceptionCounts": {},
+        "merchantHandoffSent": false,
+        "gatewayBackgroundWritesBlocked": 0,
+        "gatewayWriteResponses": 0
+      },
+      {
+        "case": "L3 basket totals, billing errors and Windcave card fields before payment",
+        "project": "live-desktop",
+        "outcome": "passed",
+        "seconds": 51.8,
+        "basket-totals": {
+          "currency": "NZD",
+          "bothProducts": 61,
+          "printoutOnly": 26,
+          "unaddedQuantityAfterReload": 0
+        },
+        "billing-postcode": {
+          "country": "NZ",
+          "blankMessage": "Enter a ZIP / postal code",
+          "linkedInlineError": true,
+          "distinctErrorColor": true,
+          "correctedValueClearsError": true
+        },
+        "billing-reload": {
+          "partialPostcodeLengthBefore": 2,
+          "reopenedPostcodeLength": 0,
+          "revertedToShippingAddress": true
+        },
+        "delivery-totals": {
+          "currency": "NZD",
+          "subtotal": 26,
+          "emailTotal": 26,
+          "courierTotal": 33,
+          "restoredEmailTotal": 26
+        },
+        "card-spacing": {
+          "typedSpaceIgnored": true,
+          "digitsPreserved": true,
+          "irregularTypingMatchesDigitsOnly": true,
+          "groupedPasteMatchesDigitsOnly": true,
+          "irregularPasteMatchesDigitsOnly": true,
+          "displayedGroupLengths": [
+            4,
+            4,
+            4,
+            4
+          ]
+        },
+        "expiry-options": {
+          "previousYearOffered": false,
+          "lastMonth": "Selected without a visible expiry error on blur",
+          "currentMonthSelectable": true
+        },
+        "gateway-reload": {
+          "partialCardCleared": true,
+          "expiryCleared": true,
+          "nameAndCvcBlank": true
+        },
+        "finalActionAttempts": 0,
+        "unexpectedNavigationRequests": 0,
+        "archivePageErrors": 0,
+        "hostedExceptionCounts": {
+          "ecommerce.dia.govt.nz StorefrontMissingToken": 8,
+          "ecommerce.dia.govt.nz Error": 2
+        },
+        "merchantHandoffSent": true,
+        "gatewayBackgroundWritesBlocked": 1,
+        "gatewayWriteResponses": 0
+      }
+    ]
+  },
+  "originalDefectRunDate": "2026-11-27",
+  "live": {
+    "startUTC": "2026-11-27T16:46:30.279Z",
+    "elapsedSeconds": 83.8,
+    "outcomes": {
+      "passed": 3,
+      "known defect reproduced": 2
+    },
+    "tests": [
+      {
+        "project": "live-desktop",
+        "case": "L1 a pending search shows progress and browser Back restores a usable starting point",
+        "outcome": "passed",
+        "seconds": 15.7,
+        "loader-geometry": {
+          "width": 130,
+          "height": 16,
+          "left": 695,
+          "right": 825,
+          "viewport": 1440,
+          "contained": true
+        },
+        "finalActionAttempts": 0,
+        "disallowedFirstPartyOrNavigationRequests": 0,
+        "uncaughtPageErrors": 0,
+        "consoleMessagesByCategory": {}
+      },
+      {
+        "project": "live-desktop",
+        "case": "L2 every registration and data cell survives pagination and two sort choices",
+        "outcome": "passed",
+        "seconds": 19.3,
+        "catalog-size": {
+          "distinctRegistrations": 52,
+          "pages": 2,
+          "fieldsPerRow": 5
+        },
+        "finalActionAttempts": 0,
+        "disallowedFirstPartyOrNavigationRequests": 0,
+        "uncaughtPageErrors": 0,
+        "consoleMessagesByCategory": {}
+      },
+      {
+        "project": "live-desktop",
+        "case": "L3 product selections recalculate the real basket and stop at guest confirmation",
+        "outcome": "passed",
+        "seconds": 27.1,
+        "checkout-boundary": {
+          "currency": "NZD",
+          "bothProducts": 61,
+          "printoutOnly": 26,
+          "unaddedQuantityAfterReload": 0,
+          "finalPage": "/maintainBasket.aspx",
+          "termsChecked": false,
+          "paymentControlEnabled": true,
+          "visibleFields": [
+            {
+              "type": "submit",
+              "id": "BodyContentPlaceholder_ShoppingCartDisplayGridControlReadOnly_EditButton"
+            },
+            {
+              "type": "checkbox",
+              "id": "BodyContentPlaceholder_TermsAndConditionsControl_cbAcceptTandC"
+            },
+            {
+              "type": "submit",
+              "id": "BodyContentPlaceholder_CancelButton2"
+            },
+            {
+              "type": "submit",
+              "id": "BodyContentPlaceholder_ProcessButton"
+            }
+          ]
+        },
+        "finalActionAttempts": 0,
+        "disallowedFirstPartyOrNavigationRequests": 0,
+        "uncaughtPageErrors": 0,
+        "consoleMessagesByCategory": {
+          "asset integrity digest mismatch": 6,
+          "inline script policy message": 3,
+          "inline style policy message": 16,
+          "inline event handler policy message": 2
+        }
+      },
+      {
+        "project": "live-desktop",
+        "case": "NZ-02 every visible death-search text field should have an accessible name",
+        "outcome": "known defect reproduced",
+        "seconds": 7.7,
+        "field-label-audit": {
+          "fieldNames": [
+            "dsur",
+            "dfirst",
+            "ddate_lower",
+            "ddate_upper",
+            "natno"
+          ]
+        },
+        "finalActionAttempts": 0,
+        "disallowedFirstPartyOrNavigationRequests": 0,
+        "uncaughtPageErrors": 0,
+        "consoleMessagesByCategory": {}
+      },
+      {
+        "project": "live-mobile",
+        "case": "NZ-01 search and results should fit a 390 px viewport",
+        "outcome": "known defect reproduced",
+        "seconds": 11.7,
+        "viewport-widths": {
+          "form": {
+            "viewport": 390,
+            "documentWidth": 984
+          },
+          "results": {
+            "viewport": 390,
+            "documentWidth": 984
+          },
+          "tableWidth": 900
+        },
+        "finalActionAttempts": 0,
+        "disallowedFirstPartyOrNavigationRequests": 0,
+        "uncaughtPageErrors": 0,
+        "consoleMessagesByCategory": {}
+      }
+    ]
+  }
+}
